@@ -1,6 +1,6 @@
 # Hey, I'm Rudy 👋
 
-Full-stack developer based in Southern California. I build real things — not just tutorials.
+Full-stack developer based in Southern California.
 
 Currently shipping **[gymrudy.com](https://gymrudy.com)** — a SaaS platform for gym session booking with real paying users, built solo from the ground up.
 
