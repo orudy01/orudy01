@@ -11,7 +11,7 @@ Hey, I'm Rudy
   transactional email. Solo build with real paying users.                                                            
   - **[rudyortega.dev](https://rudyortega.dev)** — My portfolio. Next.js 16 App Router, React 19, Tailwind v4, Framer Motion.
   - **[B&B Auto Detailing](https://www.bandbautodetailing.com)** — Marketing site for a local detailing client. React + Framer Motion.
-  -                                                                                                                  
+                                                                                                                     
   ---                                                                                                                
   Stack                                                                                                            
                   
@@ -22,8 +22,7 @@ Hey, I'm Rudy
   ---                                                                                                                
   📬 Let's connect
                   
-  - 🌐 rudyortega.dev
-  - 💪 gymrudy.com                                                                                                   
+  - 🌐 **[gymrudy.com](https://gymrudy.com)**
   - 📧 orudy01@gmail.com
                                                                                                                      
   ---             
