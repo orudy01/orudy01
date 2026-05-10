@@ -1,9 +1,7 @@
 Hey, I'm Rudy                                                                                                   
                                                                                                                      
-  Full-stack developer with a design background, based in Temecula, CA.                                              
-                                                                                                                     
-  I design and ship products end-to-end — brand and UI through to the code, payments, and infrastructure behind them.
-                                                                                                                     
+  Developer with a design background, based in Temecula, CA.                                              
+                                                                                                                                                                                                                                  
   ---                                                                                                                
   What I'm working on
                         
